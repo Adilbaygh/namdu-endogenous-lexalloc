@@ -1,0 +1,32 @@
+{
+  "upload_type": "software",
+  "title": "Lexicographic water allocation on lossy irrigation trees with endogenous terminal assignments: computational package",
+  "version": "1.0.0",
+  "publication_date": "2026-11-29",
+  "doi": "10.5281/zenodo.24652200",
+  "license": "MIT",
+  "language": "eng",
+  "creators": [
+    {
+      "name": "Kudaybergenov, Adilbay Abatbaevich",
+      "affiliation": "National University of Uzbekistan named after Mirzo Ulugbek",
+      "orcid": "0000-0002-2630-5182"
+    }
+  ],
+  "description": "<p>Python package accompanying the article \"Lexicographic Water Allocation on Lossy Irrigation Trees with Endogenous Terminal Assignments\". It implements the transport-tree and service-graph model, the three-stage lexicographic hierarchy (common satisfaction floor, weighted seasonal satisfaction, temporal variation), the fixed-share restriction, the dual guarantee certificate and a finite resource-row generation algorithm, and regenerates all numerical tables and figures of the article from fixed seeds and the included instance generators. The input data of every instance are also provided in JSON format, together with raw outputs, solver logs and environment versions.</p><p>Solver: HiGHS through SciPy. Reported run: Python 3.14.7, NumPy 2.5.5, SciPy 1.18.1 (HiGHS 1.12.0), Windows 10. The instances are synthetic; the results do not establish hydraulic executability or field performance.</p>",
+  "keywords": [
+    "irrigation networks",
+    "lexicographic optimisation",
+    "linear programming",
+    "water allocation",
+    "row generation",
+    "dual certificate"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/Adilbaygh/namdu-endogenous-lexalloc",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    }
+  ]
+}

@@ -6,5 +6,13 @@ authors:
     given-names: Adilbay Abatbaevich
     orcid: "https://orcid.org/0000-0002-2630-5182"
 license: MIT
+doi: 10.5281/zenodo.24652200
+repository-code: "https://github.com/Adilbaygh/namdu-endogenous-lexalloc"
 version: 1.0.0
 date-released: 2026-11-29
+keywords:
+  - irrigation networks
+  - lexicographic optimisation
+  - linear programming
+  - water allocation
+  - row generation

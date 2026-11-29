@@ -1,5 +1,7 @@
 # Lexicographic water allocation on lossy irrigation trees with endogenous terminal assignments
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24652200.svg)](https://doi.org/10.5281/zenodo.24652200)
+
 Computational package accompanying the manuscript *"Lexicographic Water Allocation on Lossy
 Irrigation Trees with Endogenous Terminal Assignments"* (A. A. Kudaybergenov). It implements the
 model (1)–(14) of the manuscript, the three-stage lexicographic hierarchy, the fixed-share
@@ -81,4 +83,6 @@ or field performance.
 
 ## Citation
 
-See `CITATION.cff`.
+Kudaybergenov A. A. *Lexicographic water allocation on lossy irrigation trees with endogenous terminal assignments: computational package* (version 1.0.0). Zenodo, 2026. https://doi.org/10.5281/zenodo.24652200
+
+Machine-readable metadata: `CITATION.cff` and `.zenodo.json`.
