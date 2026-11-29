@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Lexicographic water allocation on lossy irrigation trees with endogenous terminal assignments: computational package"
+authors:
+  - family-names: Kudaybergenov
+    given-names: Adilbay Abatbaevich
+    orcid: "https://orcid.org/0000-0002-2630-5182"
+license: MIT
+version: 1.0.0
+date-released: 2026-11-29

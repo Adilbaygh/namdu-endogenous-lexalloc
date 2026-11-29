@@ -1,0 +1,1224 @@
+[
+  {
+    "tag": {
+      "stage": 1,
+      "rows": 238,
+      "relaxed": false
+    },
+    "presolve": true,
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "n": 20,
+    "seed": 101,
+    "method": "full"
+  },
+  {
+    "tag": {
+      "stage": 2,
+      "rows": 238,
+      "relaxed": false
+    },
+    "presolve": true,
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "n": 20,
+    "seed": 101,
+    "method": "full"
+  },
+  {
+    "tag": {
+      "stage": 3,
+      "rows": 238,
+      "relaxed": false
+    },
+    "presolve": true,
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "n": 20,
+    "seed": 101,
+    "method": "full"
+  },
+  {
+    "tag": {
+      "stage": 1,
+      "rows": 180,
+      "relaxed": false
+    },
+    "presolve": true,
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "n": 20,
+    "seed": 101,
+    "method": "rowgen"
+  },
+  {
+    "tag": {
+      "stage": 1,
+      "rows": 195,
+      "relaxed": false
+    },
+    "presolve": true,
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "n": 20,
+    "seed": 101,
+    "method": "rowgen"
+  },
+  {
+    "tag": {
+      "stage": 2,
+      "rows": 195,
+      "relaxed": false
+    },
+    "presolve": true,
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "n": 20,
+    "seed": 101,
+    "method": "rowgen"
+  },
+  {
+    "tag": {
+      "stage": 3,
+      "rows": 195,
+      "relaxed": false
+    },
+    "presolve": true,
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "n": 20,
+    "seed": 101,
+    "method": "rowgen"
+  },
+  {
+    "tag": {
+      "stage": 1,
+      "rows": 238,
+      "relaxed": false
+    },
+    "presolve": true,
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "n": 20,
+    "seed": 202,
+    "method": "full"
+  },
+  {
+    "tag": {
+      "stage": 2,
+      "rows": 238,
+      "relaxed": false
+    },
+    "presolve": true,
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "n": 20,
+    "seed": 202,
+    "method": "full"
+  },
+  {
+    "tag": {
+      "stage": 3,
+      "rows": 238,
+      "relaxed": false
+    },
+    "presolve": true,
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "n": 20,
+    "seed": 202,
+    "method": "full"
+  },
+  {
+    "tag": {
+      "stage": 1,
+      "rows": 180,
+      "relaxed": false
+    },
+    "presolve": true,
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "n": 20,
+    "seed": 202,
+    "method": "rowgen"
+  },
+  {
+    "tag": {
+      "stage": 1,
+      "rows": 201,
+      "relaxed": false
+    },
+    "presolve": true,
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "n": 20,
+    "seed": 202,
+    "method": "rowgen"
+  },
+  {
+    "tag": {
+      "stage": 1,
+      "rows": 203,
+      "relaxed": false
+    },
+    "presolve": true,
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "n": 20,
+    "seed": 202,
+    "method": "rowgen"
+  },
+  {
+    "tag": {
+      "stage": 2,
+      "rows": 203,
+      "relaxed": false
+    },
+    "presolve": true,
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "n": 20,
+    "seed": 202,
+    "method": "rowgen"
+  },
+  {
+    "tag": {
+      "stage": 3,
+      "rows": 203,
+      "relaxed": false
+    },
+    "presolve": true,
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "n": 20,
+    "seed": 202,
+    "method": "rowgen"
+  },
+  {
+    "tag": {
+      "stage": 1,
+      "rows": 238,
+      "relaxed": false
+    },
+    "presolve": true,
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "n": 20,
+    "seed": 271,
+    "method": "full"
+  },
+  {
+    "tag": {
+      "stage": 2,
+      "rows": 238,
+      "relaxed": false
+    },
+    "presolve": true,
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "n": 20,
+    "seed": 271,
+    "method": "full"
+  },
+  {
+    "tag": {
+      "stage": 3,
+      "rows": 238,
+      "relaxed": false
+    },
+    "presolve": true,
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "n": 20,
+    "seed": 271,
+    "method": "full"
+  },
+  {
+    "tag": {
+      "stage": 1,
+      "rows": 180,
+      "relaxed": false
+    },
+    "presolve": true,
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "n": 20,
+    "seed": 271,
+    "method": "rowgen"
+  },
+  {
+    "tag": {
+      "stage": 1,
+      "rows": 195,
+      "relaxed": false
+    },
+    "presolve": true,
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "n": 20,
+    "seed": 271,
+    "method": "rowgen"
+  },
+  {
+    "tag": {
+      "stage": 1,
+      "rows": 196,
+      "relaxed": false
+    },
+    "presolve": true,
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "n": 20,
+    "seed": 271,
+    "method": "rowgen"
+  },
+  {
+    "tag": {
+      "stage": 2,
+      "rows": 196,
+      "relaxed": false
+    },
+    "presolve": true,
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "n": 20,
+    "seed": 271,
+    "method": "rowgen"
+  },
+  {
+    "tag": {
+      "stage": 2,
+      "rows": 199,
+      "relaxed": false
+    },
+    "presolve": true,
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "n": 20,
+    "seed": 271,
+    "method": "rowgen"
+  },
+  {
+    "tag": {
+      "stage": 3,
+      "rows": 199,
+      "relaxed": false
+    },
+    "presolve": true,
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "n": 20,
+    "seed": 271,
+    "method": "rowgen"
+  },
+  {
+    "tag": {
+      "stage": 1,
+      "rows": 958,
+      "relaxed": false
+    },
+    "presolve": true,
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "n": 80,
+    "seed": 101,
+    "method": "full"
+  },
+  {
+    "tag": {
+      "stage": 2,
+      "rows": 958,
+      "relaxed": false
+    },
+    "presolve": true,
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "n": 80,
+    "seed": 101,
+    "method": "full"
+  },
+  {
+    "tag": {
+      "stage": 3,
+      "rows": 958,
+      "relaxed": false
+    },
+    "presolve": true,
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "n": 80,
+    "seed": 101,
+    "method": "full"
+  },
+  {
+    "tag": {
+      "stage": 1,
+      "rows": 720,
+      "relaxed": false
+    },
+    "presolve": true,
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "n": 80,
+    "seed": 101,
+    "method": "rowgen"
+  },
+  {
+    "tag": {
+      "stage": 1,
+      "rows": 785,
+      "relaxed": false
+    },
+    "presolve": true,
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "n": 80,
+    "seed": 101,
+    "method": "rowgen"
+  },
+  {
+    "tag": {
+      "stage": 1,
+      "rows": 792,
+      "relaxed": false
+    },
+    "presolve": true,
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "n": 80,
+    "seed": 101,
+    "method": "rowgen"
+  },
+  {
+    "tag": {
+      "stage": 1,
+      "rows": 797,
+      "relaxed": false
+    },
+    "presolve": true,
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "n": 80,
+    "seed": 101,
+    "method": "rowgen"
+  },
+  {
+    "tag": {
+      "stage": 2,
+      "rows": 797,
+      "relaxed": false
+    },
+    "presolve": true,
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "n": 80,
+    "seed": 101,
+    "method": "rowgen"
+  },
+  {
+    "tag": {
+      "stage": 2,
+      "rows": 800,
+      "relaxed": false
+    },
+    "presolve": true,
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "n": 80,
+    "seed": 101,
+    "method": "rowgen"
+  },
+  {
+    "tag": {
+      "stage": 3,
+      "rows": 800,
+      "relaxed": false
+    },
+    "presolve": true,
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "n": 80,
+    "seed": 101,
+    "method": "rowgen"
+  },
+  {
+    "tag": {
+      "stage": 1,
+      "rows": 958,
+      "relaxed": false
+    },
+    "presolve": true,
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "n": 80,
+    "seed": 202,
+    "method": "full"
+  },
+  {
+    "tag": {
+      "stage": 2,
+      "rows": 958,
+      "relaxed": false
+    },
+    "presolve": true,
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "n": 80,
+    "seed": 202,
+    "method": "full"
+  },
+  {
+    "tag": {
+      "stage": 3,
+      "rows": 958,
+      "relaxed": false
+    },
+    "presolve": true,
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "n": 80,
+    "seed": 202,
+    "method": "full"
+  },
+  {
+    "tag": {
+      "stage": 1,
+      "rows": 720,
+      "relaxed": false
+    },
+    "presolve": true,
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "n": 80,
+    "seed": 202,
+    "method": "rowgen"
+  },
+  {
+    "tag": {
+      "stage": 1,
+      "rows": 777,
+      "relaxed": false
+    },
+    "presolve": true,
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "n": 80,
+    "seed": 202,
+    "method": "rowgen"
+  },
+  {
+    "tag": {
+      "stage": 1,
+      "rows": 780,
+      "relaxed": false
+    },
+    "presolve": true,
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "n": 80,
+    "seed": 202,
+    "method": "rowgen"
+  },
+  {
+    "tag": {
+      "stage": 1,
+      "rows": 781,
+      "relaxed": false
+    },
+    "presolve": true,
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "n": 80,
+    "seed": 202,
+    "method": "rowgen"
+  },
+  {
+    "tag": {
+      "stage": 1,
+      "rows": 782,
+      "relaxed": false
+    },
+    "presolve": true,
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "n": 80,
+    "seed": 202,
+    "method": "rowgen"
+  },
+  {
+    "tag": {
+      "stage": 2,
+      "rows": 782,
+      "relaxed": false
+    },
+    "presolve": true,
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "n": 80,
+    "seed": 202,
+    "method": "rowgen"
+  },
+  {
+    "tag": {
+      "stage": 2,
+      "rows": 787,
+      "relaxed": false
+    },
+    "presolve": true,
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "n": 80,
+    "seed": 202,
+    "method": "rowgen"
+  },
+  {
+    "tag": {
+      "stage": 3,
+      "rows": 787,
+      "relaxed": false
+    },
+    "presolve": true,
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "n": 80,
+    "seed": 202,
+    "method": "rowgen"
+  },
+  {
+    "tag": {
+      "stage": 1,
+      "rows": 958,
+      "relaxed": false
+    },
+    "presolve": true,
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "n": 80,
+    "seed": 271,
+    "method": "full"
+  },
+  {
+    "tag": {
+      "stage": 2,
+      "rows": 958,
+      "relaxed": false
+    },
+    "presolve": true,
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "n": 80,
+    "seed": 271,
+    "method": "full"
+  },
+  {
+    "tag": {
+      "stage": 3,
+      "rows": 958,
+      "relaxed": false
+    },
+    "presolve": true,
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "n": 80,
+    "seed": 271,
+    "method": "full"
+  },
+  {
+    "tag": {
+      "stage": 1,
+      "rows": 720,
+      "relaxed": false
+    },
+    "presolve": true,
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "n": 80,
+    "seed": 271,
+    "method": "rowgen"
+  },
+  {
+    "tag": {
+      "stage": 1,
+      "rows": 777,
+      "relaxed": false
+    },
+    "presolve": true,
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "n": 80,
+    "seed": 271,
+    "method": "rowgen"
+  },
+  {
+    "tag": {
+      "stage": 1,
+      "rows": 784,
+      "relaxed": false
+    },
+    "presolve": true,
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "n": 80,
+    "seed": 271,
+    "method": "rowgen"
+  },
+  {
+    "tag": {
+      "stage": 1,
+      "rows": 786,
+      "relaxed": false
+    },
+    "presolve": true,
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "n": 80,
+    "seed": 271,
+    "method": "rowgen"
+  },
+  {
+    "tag": {
+      "stage": 1,
+      "rows": 787,
+      "relaxed": false
+    },
+    "presolve": true,
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "n": 80,
+    "seed": 271,
+    "method": "rowgen"
+  },
+  {
+    "tag": {
+      "stage": 1,
+      "rows": 789,
+      "relaxed": false
+    },
+    "presolve": true,
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "n": 80,
+    "seed": 271,
+    "method": "rowgen"
+  },
+  {
+    "tag": {
+      "stage": 2,
+      "rows": 789,
+      "relaxed": false
+    },
+    "presolve": true,
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "n": 80,
+    "seed": 271,
+    "method": "rowgen"
+  },
+  {
+    "tag": {
+      "stage": 3,
+      "rows": 789,
+      "relaxed": false
+    },
+    "presolve": true,
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "n": 80,
+    "seed": 271,
+    "method": "rowgen"
+  },
+  {
+    "tag": {
+      "stage": 1,
+      "rows": 2398,
+      "relaxed": false
+    },
+    "presolve": true,
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "n": 200,
+    "seed": 101,
+    "method": "full"
+  },
+  {
+    "tag": {
+      "stage": 2,
+      "rows": 2398,
+      "relaxed": false
+    },
+    "presolve": true,
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "n": 200,
+    "seed": 101,
+    "method": "full"
+  },
+  {
+    "tag": {
+      "stage": 3,
+      "rows": 2398,
+      "relaxed": false
+    },
+    "presolve": true,
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "n": 200,
+    "seed": 101,
+    "method": "full"
+  },
+  {
+    "tag": {
+      "stage": 1,
+      "rows": 1800,
+      "relaxed": false
+    },
+    "presolve": true,
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "n": 200,
+    "seed": 101,
+    "method": "rowgen"
+  },
+  {
+    "tag": {
+      "stage": 1,
+      "rows": 1940,
+      "relaxed": false
+    },
+    "presolve": true,
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "n": 200,
+    "seed": 101,
+    "method": "rowgen"
+  },
+  {
+    "tag": {
+      "stage": 1,
+      "rows": 1973,
+      "relaxed": false
+    },
+    "presolve": true,
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "n": 200,
+    "seed": 101,
+    "method": "rowgen"
+  },
+  {
+    "tag": {
+      "stage": 1,
+      "rows": 1983,
+      "relaxed": false
+    },
+    "presolve": true,
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "n": 200,
+    "seed": 101,
+    "method": "rowgen"
+  },
+  {
+    "tag": {
+      "stage": 1,
+      "rows": 1985,
+      "relaxed": false
+    },
+    "presolve": true,
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "n": 200,
+    "seed": 101,
+    "method": "rowgen"
+  },
+  {
+    "tag": {
+      "stage": 2,
+      "rows": 1985,
+      "relaxed": false
+    },
+    "presolve": true,
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "n": 200,
+    "seed": 101,
+    "method": "rowgen"
+  },
+  {
+    "tag": {
+      "stage": 2,
+      "rows": 1988,
+      "relaxed": false
+    },
+    "presolve": true,
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "n": 200,
+    "seed": 101,
+    "method": "rowgen"
+  },
+  {
+    "tag": {
+      "stage": 3,
+      "rows": 1988,
+      "relaxed": false
+    },
+    "presolve": true,
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "n": 200,
+    "seed": 101,
+    "method": "rowgen"
+  },
+  {
+    "tag": {
+      "stage": 1,
+      "rows": 2398,
+      "relaxed": false
+    },
+    "presolve": true,
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "n": 200,
+    "seed": 202,
+    "method": "full"
+  },
+  {
+    "tag": {
+      "stage": 2,
+      "rows": 2398,
+      "relaxed": false
+    },
+    "presolve": true,
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "n": 200,
+    "seed": 202,
+    "method": "full"
+  },
+  {
+    "tag": {
+      "stage": 3,
+      "rows": 2398,
+      "relaxed": false
+    },
+    "presolve": true,
+    "status": 2,
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "n": 200,
+    "seed": 202,
+    "method": "full"
+  },
+  {
+    "tag": {
+      "stage": 3,
+      "rows": 2398,
+      "relaxed": false
+    },
+    "presolve": false,
+    "status": 2,
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is Infeasible)",
+    "n": 200,
+    "seed": 202,
+    "method": "full"
+  },
+  {
+    "tag": {
+      "stage": 3,
+      "rows": 2398,
+      "relaxed": true
+    },
+    "presolve": true,
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "n": 200,
+    "seed": 202,
+    "method": "full"
+  },
+  {
+    "tag": {
+      "stage": 1,
+      "rows": 1800,
+      "relaxed": false
+    },
+    "presolve": true,
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "n": 200,
+    "seed": 202,
+    "method": "rowgen"
+  },
+  {
+    "tag": {
+      "stage": 1,
+      "rows": 1943,
+      "relaxed": false
+    },
+    "presolve": true,
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "n": 200,
+    "seed": 202,
+    "method": "rowgen"
+  },
+  {
+    "tag": {
+      "stage": 1,
+      "rows": 1963,
+      "relaxed": false
+    },
+    "presolve": true,
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "n": 200,
+    "seed": 202,
+    "method": "rowgen"
+  },
+  {
+    "tag": {
+      "stage": 1,
+      "rows": 1967,
+      "relaxed": false
+    },
+    "presolve": true,
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "n": 200,
+    "seed": 202,
+    "method": "rowgen"
+  },
+  {
+    "tag": {
+      "stage": 1,
+      "rows": 1970,
+      "relaxed": false
+    },
+    "presolve": true,
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "n": 200,
+    "seed": 202,
+    "method": "rowgen"
+  },
+  {
+    "tag": {
+      "stage": 1,
+      "rows": 1971,
+      "relaxed": false
+    },
+    "presolve": true,
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "n": 200,
+    "seed": 202,
+    "method": "rowgen"
+  },
+  {
+    "tag": {
+      "stage": 2,
+      "rows": 1971,
+      "relaxed": false
+    },
+    "presolve": true,
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "n": 200,
+    "seed": 202,
+    "method": "rowgen"
+  },
+  {
+    "tag": {
+      "stage": 2,
+      "rows": 1977,
+      "relaxed": false
+    },
+    "presolve": true,
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "n": 200,
+    "seed": 202,
+    "method": "rowgen"
+  },
+  {
+    "tag": {
+      "stage": 3,
+      "rows": 1977,
+      "relaxed": false
+    },
+    "presolve": true,
+    "status": 2,
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "n": 200,
+    "seed": 202,
+    "method": "rowgen"
+  },
+  {
+    "tag": {
+      "stage": 3,
+      "rows": 1977,
+      "relaxed": false
+    },
+    "presolve": false,
+    "status": 2,
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is Infeasible)",
+    "n": 200,
+    "seed": 202,
+    "method": "rowgen"
+  },
+  {
+    "tag": {
+      "stage": 3,
+      "rows": 1977,
+      "relaxed": true
+    },
+    "presolve": true,
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "n": 200,
+    "seed": 202,
+    "method": "rowgen"
+  },
+  {
+    "tag": {
+      "stage": 1,
+      "rows": 2398,
+      "relaxed": false
+    },
+    "presolve": true,
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "n": 200,
+    "seed": 271,
+    "method": "full"
+  },
+  {
+    "tag": {
+      "stage": 2,
+      "rows": 2398,
+      "relaxed": false
+    },
+    "presolve": true,
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "n": 200,
+    "seed": 271,
+    "method": "full"
+  },
+  {
+    "tag": {
+      "stage": 3,
+      "rows": 2398,
+      "relaxed": false
+    },
+    "presolve": true,
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "n": 200,
+    "seed": 271,
+    "method": "full"
+  },
+  {
+    "tag": {
+      "stage": 1,
+      "rows": 1800,
+      "relaxed": false
+    },
+    "presolve": true,
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "n": 200,
+    "seed": 271,
+    "method": "rowgen"
+  },
+  {
+    "tag": {
+      "stage": 1,
+      "rows": 1952,
+      "relaxed": false
+    },
+    "presolve": true,
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "n": 200,
+    "seed": 271,
+    "method": "rowgen"
+  },
+  {
+    "tag": {
+      "stage": 1,
+      "rows": 1979,
+      "relaxed": false
+    },
+    "presolve": true,
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "n": 200,
+    "seed": 271,
+    "method": "rowgen"
+  },
+  {
+    "tag": {
+      "stage": 1,
+      "rows": 1982,
+      "relaxed": false
+    },
+    "presolve": true,
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "n": 200,
+    "seed": 271,
+    "method": "rowgen"
+  },
+  {
+    "tag": {
+      "stage": 1,
+      "rows": 1983,
+      "relaxed": false
+    },
+    "presolve": true,
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "n": 200,
+    "seed": 271,
+    "method": "rowgen"
+  },
+  {
+    "tag": {
+      "stage": 2,
+      "rows": 1983,
+      "relaxed": false
+    },
+    "presolve": true,
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "n": 200,
+    "seed": 271,
+    "method": "rowgen"
+  },
+  {
+    "tag": {
+      "stage": 2,
+      "rows": 1985,
+      "relaxed": false
+    },
+    "presolve": true,
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "n": 200,
+    "seed": 271,
+    "method": "rowgen"
+  },
+  {
+    "tag": {
+      "stage": 3,
+      "rows": 1985,
+      "relaxed": false
+    },
+    "presolve": true,
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "n": 200,
+    "seed": 271,
+    "method": "rowgen"
+  }
+]

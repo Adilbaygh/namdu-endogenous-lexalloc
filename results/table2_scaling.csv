@@ -1,0 +1,7 @@
+users,method,time_s_median,peak_MiB_median,rows_kept_median,solver_calls_median,net_variables,physical_rows_total
+20,Full LP,0.0295,71.8,238,3,120,238
+20,Row generation,0.0419,71.8,199,5,120,238
+80,Full LP,0.0935,74.4,958,3,480,958
+80,Row generation,0.1535,74.2,789,8,480,958
+200,Full LP,0.4119,80.5,2398,3,1200,2398
+200,Row generation,0.5751,78.9,1985,8,1200,2398

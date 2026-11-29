@@ -1,0 +1,96 @@
+{
+ "name": "benchmark-endogenous",
+ "periods": 1,
+ "note": "null = unbounded (infinite) limit; node 0 is the source; edge v is the edge entering node v; arrays are indexed [period][...]",
+ "parent": [
+  -1,
+  0,
+  0
+ ],
+ "eta_edge_efficiency": [
+  [
+   1.0,
+   0.8,
+   0.8
+  ]
+ ],
+ "C_edge_capacity": [
+  [
+   null,
+   null,
+   null
+  ]
+ ],
+ "terminals_node_id": [
+  1,
+  2
+ ],
+ "Nbar_terminal_gross_capacity": [
+  [
+   0.5,
+   1.6
+  ]
+ ],
+ "Delta_available_service_time": [
+  [
+   null,
+   null
+  ]
+ ],
+ "d_demand": [
+  [
+   1.0,
+   1.0
+  ]
+ ],
+ "w_seasonal_weight": [
+  1.0,
+  1.0
+ ],
+ "links_terminal_user": [
+  [
+   0,
+   0
+  ],
+  [
+   0,
+   1
+  ],
+  [
+   1,
+   0
+  ],
+  [
+   1,
+   1
+  ]
+ ],
+ "gamma_local_efficiency": [
+  [
+   0.8,
+   0.8,
+   1.0,
+   1.0
+  ]
+ ],
+ "zbar_net_link_capacity": [
+  [
+   null,
+   null,
+   null,
+   null
+  ]
+ ],
+ "q_service_discharge": [
+  [
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ]
+ ],
+ "W_source_limit": [
+  2.625
+ ],
+ "W_season_quota": null
+}

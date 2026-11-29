@@ -1,0 +1,52 @@
+{
+  "fixed": {
+    "expected": 0.4,
+    "lp": 0.4,
+    "rowgen": 0.4,
+    "dual": NaN,
+    "periods": 1,
+    "time_limit": "no",
+    "seasonal_quota": "no",
+    "stage1_source_volume": NaN
+  },
+  "endogenous": {
+    "expected": 1.0,
+    "lp": 1.0,
+    "rowgen": 1.0,
+    "dual": 1.0,
+    "periods": 1,
+    "time_limit": "no",
+    "seasonal_quota": "no",
+    "stage1_source_volume": 2.625
+  },
+  "time": {
+    "expected": 0.6,
+    "lp": 0.6000000000000001,
+    "rowgen": 0.6000000000000001,
+    "dual": 0.6000000000000001,
+    "periods": 1,
+    "time_limit": "yes",
+    "seasonal_quota": "no",
+    "stage1_source_volume": 1.625
+  },
+  "season": {
+    "expected": 0.7,
+    "lp": 0.7000000000000001,
+    "rowgen": 0.7000000000000001,
+    "dual": 0.7000000000000001,
+    "periods": 2,
+    "time_limit": "no",
+    "seasonal_quota": "3.5",
+    "stage1_source_volume": 3.5000000000000018
+  },
+  "both": {
+    "expected": 0.6,
+    "lp": 0.6000000000000001,
+    "rowgen": 0.6000000000000001,
+    "dual": 0.6000000000000001,
+    "periods": 2,
+    "time_limit": "yes",
+    "seasonal_quota": "3.5",
+    "stage1_source_volume": 3.25
+  }
+}

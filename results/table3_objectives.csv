@@ -1,0 +1,8 @@
+plan,minimum_ratio,seasonal_satisfaction,variation,net_volume,source_volume
+Fixed-share floor,0.6003,0.6003,0.000,175.850,279.923
+Fixed-share stages 1-2,0.6003,0.6575,13.954,192.632,305.643
+Fixed-share stages 1-3,0.6003,0.6575,13.954,192.632,305.643
+Maximum net volume,0.0000,0.7057,54.639,206.742,310.989
+Endogenous stage 1,0.6341,0.6341,0.000,185.771,291.955
+Endogenous stages 1-2,0.6341,0.6903,13.314,202.241,310.875
+Endogenous stages 1-3,0.6341,0.6903,13.314,202.241,310.875

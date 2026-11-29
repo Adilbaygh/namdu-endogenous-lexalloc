@@ -1,0 +1,6 @@
+setting,periods,T2_time_limit,seasonal_quota,analytical,full_LP,row_generation,dual_(11),abs_error,stage1_source_volume
+Equal fixed net shares,1,no,no,0.4000,0.4000000000,0.4000000000,nan,0.00e+00,nan
+Endogenous terminal deliveries,1,no,no,1.0000,1.0000000000,1.0000000000,1.0000000000,0.00e+00,2.6250
+"Endogenous deliveries, added time limit",1,yes,no,0.6000,0.6000000000,0.6000000000,0.6000000000,1.11e-16,1.6250
+"Two periods, seasonal quota, no time limit",2,no,3.5,0.7000,0.7000000000,0.7000000000,0.7000000000,1.11e-16,3.5000
+"Two periods, time limit and seasonal quota",2,yes,3.5,0.6000,0.6000000000,0.6000000000,0.6000000000,1.11e-16,3.2500

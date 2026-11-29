@@ -1,0 +1,140 @@
+{
+ "name": "stage3-counterexample",
+ "periods": 2,
+ "note": "null = unbounded (infinite) limit; node 0 is the source; edge v is the edge entering node v; arrays are indexed [period][...]",
+ "parent": [
+  -1,
+  0,
+  0,
+  0
+ ],
+ "eta_edge_efficiency": [
+  [
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  [
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ]
+ ],
+ "C_edge_capacity": [
+  [
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   null,
+   null,
+   null,
+   null
+  ]
+ ],
+ "terminals_node_id": [
+  1,
+  2,
+  3
+ ],
+ "Nbar_terminal_gross_capacity": [
+  [
+   null,
+   null,
+   null
+  ],
+  [
+   null,
+   null,
+   null
+  ]
+ ],
+ "Delta_available_service_time": [
+  [
+   null,
+   null,
+   null
+  ],
+  [
+   null,
+   null,
+   null
+  ]
+ ],
+ "d_demand": [
+  [
+   1.0,
+   1.0,
+   1.0
+  ],
+  [
+   1.0,
+   1.0,
+   1.0
+  ]
+ ],
+ "w_seasonal_weight": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "links_terminal_user": [
+  [
+   0,
+   0
+  ],
+  [
+   1,
+   1
+  ],
+  [
+   2,
+   2
+  ]
+ ],
+ "gamma_local_efficiency": [
+  [
+   1.0,
+   1.0,
+   0.5
+  ],
+  [
+   1.0,
+   1.0,
+   0.5
+  ]
+ ],
+ "zbar_net_link_capacity": [
+  [
+   null,
+   null,
+   0.3
+  ],
+  [
+   null,
+   null,
+   0.3
+  ]
+ ],
+ "q_service_discharge": [
+  [
+   1.0,
+   1.0,
+   1.0
+  ],
+  [
+   1.0,
+   1.0,
+   1.0
+  ]
+ ],
+ "W_source_limit": [
+  2.0,
+  2.0
+ ],
+ "W_season_quota": null
+}

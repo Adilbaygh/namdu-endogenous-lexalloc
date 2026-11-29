@@ -1,0 +1,151 @@
+{
+  "max_objective_discrepancy": 2.2497559371004172e-10,
+  "max_disc_lambda": 2.220446049250313e-16,
+  "max_disc_S": 8.881784197001252e-16,
+  "max_disc_Omega": 2.2497559371004172e-10,
+  "worst_residuals": {
+    "viol_resource": 2.842170943040401e-14,
+    "viol_resource_scaled": 3.507249049917511e-16,
+    "viol_demand": 1.1102230246251565e-16,
+    "viol_floor": 1.0000001937626735e-09,
+    "S_deviation": 1.000000304784976e-09
+  },
+  "worst_residuals_where": {
+    "viol_resource": [
+      200,
+      202,
+      "full"
+    ],
+    "viol_resource_scaled": [
+      200,
+      271,
+      "rowgen"
+    ],
+    "viol_demand": [
+      200,
+      202,
+      "full"
+    ],
+    "viol_floor": [
+      200,
+      202,
+      "rowgen"
+    ],
+    "S_deviation": [
+      200,
+      202,
+      "full"
+    ]
+  },
+  "row_reduction": [
+    [
+      20,
+      238,
+      199,
+      "16.39"
+    ],
+    [
+      80,
+      958,
+      789,
+      "17.64"
+    ],
+    [
+      200,
+      2398,
+      1985,
+      "17.22"
+    ]
+  ],
+  "max_violation": 1.999262089213971e-09,
+  "retries": [
+    [
+      200,
+      202,
+      "full",
+      1,
+      1
+    ],
+    [
+      200,
+      202,
+      "rowgen",
+      1,
+      1
+    ]
+  ],
+  "repeat": 1,
+  "environment": {
+    "python": "3.14.7",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "os": "Windows 10",
+    "machine": "AMD64",
+    "processor": "AMD64 Family 23 Model 104 Stepping 1, AuthenticAMD",
+    "logical_cpus": 12,
+    "highs": "1.12.0",
+    "ram_GiB": 7.3
+  },
+  "table": [
+    [
+      20,
+      "Full LP",
+      "0.0295",
+      "71.8",
+      238,
+      3,
+      120,
+      238
+    ],
+    [
+      20,
+      "Row generation",
+      "0.0419",
+      "71.8",
+      199,
+      5,
+      120,
+      238
+    ],
+    [
+      80,
+      "Full LP",
+      "0.0935",
+      "74.4",
+      958,
+      3,
+      480,
+      958
+    ],
+    [
+      80,
+      "Row generation",
+      "0.1535",
+      "74.2",
+      789,
+      8,
+      480,
+      958
+    ],
+    [
+      200,
+      "Full LP",
+      "0.4119",
+      "80.5",
+      2398,
+      3,
+      1200,
+      2398
+    ],
+    [
+      200,
+      "Row generation",
+      "0.5751",
+      "78.9",
+      1985,
+      8,
+      1200,
+      2398
+    ]
+  ]
+}
